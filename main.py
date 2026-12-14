@@ -12,6 +12,7 @@ TEXT = (
 
 
 def main():
+    # Name plus celebration inside 140 characters.
     assert "\n" not in TEXT and len(TEXT) <= 140, len(TEXT)
     out = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
